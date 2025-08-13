@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <title>Student Dashboard | PraRoz</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">P</div>
+                <h1>PraRoz</h1>
+            </div>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="home.html" class="nav-link">HOME</a>
+                <a href="#" class="nav-link active">DASHBOARD</a>
+                <a href="#" class="nav-link">MY COURSES</a>
+                <a href="#" class="nav-link">CERTIFICATES</a>
+                <a href="#" class="nav-link">PROFILE</a>
+            </nav>
+
+            <div class="header-right">
+                <div class="notifications" id="notificationBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="user-profile" id="userProfile">
+                    <img src="https://ui-avatars.com/api/?name=Student&background=ff6b35&color=fff" alt="Profile" class="profile-img">
+                    <span class="user-name" id="userName">Student</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <button class="logout-btn" id="logoutBtn">Logout</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="dashboard-main">
+        <div class="dashboard-container">
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div class="welcome-content">
+                    <h1>Welcome back, <span id="welcomeUserName">Student</span>! 👋</h1>
+                    <p>Continue your learning journey and achieve your goals.</p>
+                </div>
+                <div class="quick-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="enrolledCourses">3</h3>
+                            <p>Enrolled Courses</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="completedCourses">1</h3>
+                            <p>Completed</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="certificates">2</h3>
+                            <p>Certificates</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="learningStreak">7</h3>
+                            <p>Day Streak</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Current Courses -->
+                <section class="dashboard-card current-courses">
+                    <div class="card-header">
+                        <h2><i class="fas fa-play-circle"></i> Continue Learning</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="courses-list" id="currentCourses">
+                        <!-- Courses will be loaded by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Recent Activity -->
+                <section class="dashboard-card recent-activity">
+                    <div class="card-header">
+                        <h2><i class="fas fa-clock"></i> Recent Activity</h2>
+                    </div>
+                    <div class="activity-list" id="recentActivity">
+                        <!-- Activity will be loaded by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Upcoming Assignments -->
+                <section class="dashboard-card assignments">
+                    <div class="card-header">
+                        <h2><i class="fas fa-tasks"></i> Upcoming Assignments</h2>
+                    </div>
+                    <div class="assignments-list" id="upcomingAssignments">
+                        <!-- Assignments will be loaded by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Learning Progress -->
+                <section class="dashboard-card progress-overview">
+                    <div class="card-header">
+                        <h2><i class="fas fa-chart-line"></i> Learning Progress</h2>
+                    </div>
+                    <div class="progress-content">
+                        <div class="overall-progress">
+                            <div class="progress-circle" id="overallProgress">
+                                <svg width="120" height="120">
+                                    <circle cx="60" cy="60" r="50" stroke="#e0e0e0" stroke-width="8" fill="none"/>
+                                    <circle cx="60" cy="60" r="50" stroke="#ff6b35" stroke-width="8" fill="none" 
+                                            stroke-dasharray="314" stroke-dashoffset="125" class="progress-bar"/>
+                                </svg>
+                                <div class="progress-text">
+                                    <span class="percentage">60%</span>
+                                    <span class="label">Overall</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="progress-details">
+                            <div class="progress-item">
+                                <span class="course-name">HTML & CSS</span>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar" style="width: 85%"></div>
+                                </div>
+                                <span class="progress-percent">85%</span>
+                            </div>
+                            <div class="progress-item">
+                                <span class="course-name">JavaScript</span>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar" style="width: 60%"></div>
+                                </div>
+                                <span class="progress-percent">60%</span>
+                            </div>
+                            <div class="progress-item">
+                                <span class="course-name">React</span>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar" style="width: 35%"></div>
+                                </div>
+                                <span class="progress-percent">35%</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Achievements -->
+                <section class="dashboard-card achievements">
+                    <div class="card-header">
+                        <h2><i class="fas fa-medal"></i> Recent Achievements</h2>
+                    </div>
+                    <div class="achievements-grid" id="recentAchievements">
+                        <!-- Achievements will be loaded by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Recommended Courses -->
+                <section class="dashboard-card recommendations">
+                    <div class="card-header">
+                        <h2><i class="fas fa-lightbulb"></i> Recommended for You</h2>
+                    </div>
+                    <div class="recommendations-list" id="recommendedCourses">
+                        <!-- Recommendations will be loaded by JavaScript -->
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Notification Dropdown -->
+    <div class="notification-dropdown" id="notificationDropdown">
+        <div class="notification-header">
+            <h3>Notifications</h3>
+            <button class="mark-all-read">Mark all as read</button>
+        </div>
+        <div class="notification-list" id="notificationList">
+            <!-- Notifications will be loaded by JavaScript -->
+        </div>
+    </div>
+
+    <!-- User Profile Dropdown -->
+    <div class="profile-dropdown" id="profileDropdown">
+        <div class="profile-info">
+            <img src="https://ui-avatars.com/api/?name=Student&background=ff6b35&color=fff" alt="Profile">
+            <div>
+                <h4 id="profileName">Student Name</h4>
+                <p id="profileEmail">student@example.com</p>
+            </div>
+        </div>
+        <div class="profile-menu">
+            <a href="#"><i class="fas fa-user"></i> My Profile</a>
+            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+            <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+            <hr>
+            <a href="#" id="profileLogout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

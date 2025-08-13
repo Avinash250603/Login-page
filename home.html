@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="home.css">
+    <title>PraRoz - Web Design & Development Course</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">P</div>
+                <h1>PraRoz</h1>
+            </div>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">HOME</a>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#services" class="nav-link">SERVICE</a>
+                <a href="#design" class="nav-link">DESIGN</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+                <a href="dashboard.html" class="nav-link dashboard-link">DASHBOARD</a>
+            </nav>
+
+            <div class="header-right">
+                <form class="search-form" id="searchForm">
+                    <input type="text" placeholder="Search courses..." id="searchInput" class="search-input">
+                    <button type="submit" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+                <button class="logout-btn" id="logoutBtn">Logout</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Web Design &<br />
+                        <span class="highlight">Development</span><br />
+                        <span class="course-text">Course</span>
+                    </h1>
+                    <div class="hero-description">
+                        <p>Web Design is a specialisation of the design stream. They also use HTML,</p>
+                        <p>CSS, WYSIWYG editing software, mark up validators etc.,</p>
+                        <p>to create design elements.</p>
+                    </div>
+                    <button class="cta-button" id="joinUsBtn">JOIN US</button>
+                </div>
+
+                 <!-- NEW CODE - Replace the above section with this  -->
+<div class="hero-visual">
+    <div class="web-dev-illustration">
+        <div class="monitor">
+            <div class="screen">
+                <div class="code-lines">
+                    <div class="line"></div>
+                    <div class="line short"></div>
+                    <div class="line"></div>
+                    <div class="line medium"></div>
+                </div>
+            </div>
+        </div>
+        <div class="floating-shapes">
+            <div class="shape circle"></div>
+            <div class="shape cube"></div>
+            <div class="shape triangle"></div>
+        </div>
+        <div class="start-button">START</div>
+    </div>
+</div>
+            </div>
+
+            <!-- Features Preview -->
+            <div class="features-preview">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Learn modern web development with HTML, CSS, JavaScript and popular frameworks.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Master the art of creating beautiful and user-friendly interfaces.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Create websites that work perfectly on all devices and screen sizes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About PraRoz</h2>
+                <p class="section-subtitle">Empowering the next generation of web developers</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Expert Instructors</h3>
+                        <p>Learn from industry professionals with years of real-world experience in web development and design.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h3>Hands-on Projects</h3>
+                        <p>Build real-world projects that you can showcase in your portfolio and impress potential employers.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Community Support</h3>
+                        <p>Join a vibrant community of learners and get help whenever you need it from peers and mentors.</p>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="5000">0</div>
+                        <div class="stat-label">Students Enrolled</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Courses Available</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="95">0</div>
+                        <div class="stat-label">Success Rate %</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="24">0</div>
+                        <div class="stat-label">Expert Instructors</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive learning solutions for your success</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Master HTML, CSS, JavaScript, React, Vue.js and create stunning user interfaces.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> HTML5 & CSS3</li>
+                        <li><i class="fas fa-check"></i> JavaScript ES6+</li>
+                        <li><i class="fas fa-check"></i> React & Vue.js</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                    </ul>
+                    <button class="service-btn">Learn More</button>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Full Stack Development</h3>
+                    <p>Complete web development course covering both frontend and backend technologies.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Frontend Technologies</li>
+                        <li><i class="fas fa-check"></i> Node.js & Express</li>
+                        <li><i class="fas fa-check"></i> Database Management</li>
+                        <li><i class="fas fa-check"></i> API Development</li>
+                    </ul>
+                    <button class="service-btn">Learn More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Learn design principles, user experience, and create beautiful digital experiences.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Design Principles</li>
+                        <li><i class="fas fa-check"></i> Figma & Adobe XD</li>
+                        <li><i class="fas fa-check"></i> User Research</li>
+                        <li><i class="fas fa-check"></i> Prototyping</li>
+                    </ul>
+                    <button class="service-btn">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Portfolio Section -->
+    <section class="design-section" id="design">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Design Showcase</h2>
+                <p class="section-subtitle">Student projects and professional work</p>
+            </div>
+
+            <div class="design-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+            </div>
+
+            <div class="design-grid">
+                <div class="design-item" data-category="web">
+                    <div class="design-image">
+                        <div class="design-placeholder">
+                            <i class="fas fa-globe"></i>
+                            <h4>E-commerce Website</h4>
+                        </div>
+                        <div class="design-overlay">
+                            <button class="design-btn"><i class="fas fa-eye"></i></button>
+                            <button class="design-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-item" data-category="mobile">
+                    <div class="design-image">
+                        <div class="design-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Food Delivery App</h4>
+                        </div>
+                        <div class="design-overlay">
+                            <button class="design-btn"><i class="fas fa-eye"></i></button>
+                            <button class="design-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-item" data-category="ui">
+                    <div class="design-image">
+                        <div class="design-placeholder">
+                            <i class="fas fa-paint-brush"></i>
+                            <h4>Dashboard UI</h4>
+                        </div>
+                        <div class="design-overlay">
+                            <button class="design-btn"><i class="fas fa-eye"></i></button>
+                            <button class="design-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-item" data-category="web">
+                    <div class="design-image">
+                        <div class="design-placeholder">
+                            <i class="fas fa-laptop"></i>
+                            <h4>Portfolio Website</h4>
+                        </div>
+                        <div class="design-overlay">
+                            <button class="design-btn"><i class="fas fa-eye"></i></button>
+                            <button class="design-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-item" data-category="mobile">
+                    <div class="design-image">
+                        <div class="design-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                            <h4>Shopping App</h4>
+                        </div>
+                        <div class="design-overlay">
+                            <button class="design-btn"><i class="fas fa-eye"></i></button>
+                            <button class="design-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-item" data-category="ui">
+                    <div class="design-image">
+                        <div class="design-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                            <h4>Analytics Interface</h4>
+                        </div>
+                        <div class="design-overlay">
+                            <button class="design-btn"><i class="fas fa-eye"></i></button>
+                            <button class="design-btn"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer/Contact Section -->
+    <footer class="footer-section" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <div class="logo-icon">P</div>
+                            <h2>PraRoz</h2>
+                        </div>
+                        <p>Empowering the next generation of web developers with comprehensive courses and hands-on experience.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h3>Courses</h3>
+                            <ul>
+                                <li><a href="#">HTML & CSS</a></li>
+                                <li><a href="#">JavaScript</a></li>
+                                <li><a href="#">React Development</a></li>
+                                <li><a href="#">Node.js</a></li>
+                                <li><a href="#">UI/UX Design</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h3>Company</h3>
+                            <ul>
+                                <li><a href="#about">About Us</a></li>
+                                <li><a href="#">Our Team</a></li>
+                                <li><a href="#">Careers</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Press</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h3>Support</h3>
+                            <ul>
+                                <li><a href="#">Help Center</a></li>
+                                <li><a href="#">Community</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Terms of Service</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>info@praroz.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+1 (555) 123-4567</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>123 Learning St, Education City</span>
+                            </div>
+                        </div>
+
+                        <div class="newsletter">
+                            <h4>Subscribe to Newsletter</h4>
+                            <form class="newsletter-form">
+                                <input type="email" placeholder="Enter your email" required>
+                                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-divider"></div>
+                    <div class="footer-bottom-content">
+                        <p>&copy; 2024 PraRoz. All rights reserved.</p>
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy</a>
+                            <a href="#">Terms</a>
+                            <a href="#">Cookies</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>
